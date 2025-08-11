@@ -21,45 +21,7 @@ This project analyzes Netflix titles by:
 - **AI-Powered Naming**: Uses Gemini AI to generate catchy, vibe-based cluster names
 - **Sample Output**: Shows representative movies from each mood cluster
 
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/netflix-mood-clustering.git
-   cd netflix-mood-clustering
-Install dependencies:
-
-bash
-pip install pandas scikit-learn google-generativeai
-Obtain a Google Gemini API key and replace "your api" in the script
-
-Usage
-Prepare your Netflix titles data in a CSV file named titles.csv with columns: id, title, description, genres
-
-Run the script:
-
-bash
-python netflix_mood_clustering.py
-The script will output:
-
-Generated mood cluster names (e.g., "delulu nights", "3 am movie")
-
-Sample movies from each cluster
-
-The final cluster names mapping
-
-Code Structure
-Data Processing: Filters and cleans Netflix title data
-
-Feature Extraction: Uses TF-IDF to vectorize descriptions
-
-Clustering: K-Means with 6 clusters
-
-Cluster Naming: Gemini AI generates human-friendly mood names
-
-Results: Displays cluster names with sample movies
-
-Example Output
+**Example Output**
 text
 === Кластер 0: DreamWeave ===
  - Sea Power: A look at the war ships through history. The battleships, aircraft carriers, cruisers, destroyers, frigates, corvettes, ...
@@ -103,19 +65,3 @@ text
  - The Talented Mr. Ripley: Tom Ripley is a calculating young man who believes it's better to be a fake somebody than a real nobody. Opportunity kno...
  - Aquarius: In the late 1960s, a Los Angeles police sergeant with a complicated personal life starts tracking a small-time criminal ...
 {0: 'DreamWeave', 1: 'Inner Tides', 2: 'Heart Tides', 3: 'Heartbeats', 4: 'Heartbeats', 5: 'Heartbeats'}
-Customization
-Adjust num_clusters to change the number of mood categories
-
-Modify the Gemini prompt in generate_cluster_name() for different naming styles
-
-Change TF-IDF parameters (max_df, min_df, etc.) to alter text processing
-
-Requirements
-Python 3.8+
-
-pandas
-
-scikit-learn
-
-google-generativeai
-
